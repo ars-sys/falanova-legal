@@ -35,7 +35,7 @@
 
 <h1>プライバシーポリシー / Privacy Policy</h1>
 <p class="meta">FalaNova ／ 提供者: ARS, K.K.</p>
-<p class="meta">最終更新日 / Last updated: 2026-11-21 ／ お問い合わせ: <a href="mailto:developer@ars-dev.co.jp">developer@ars-dev.co.jp</a></p>
+<p class="meta">最終更新日 / Last updated: 2026-11-24 ／ お問い合わせ: <a href="mailto:developer@ars-dev.co.jp">developer@ars-dev.co.jp</a></p>
 
 <hr>
 
@@ -47,6 +47,7 @@
 <h3>2. 取得・処理する情報</h3>
 <ul>
   <li><strong>学習コンテンツ（テキスト）</strong>: 会話練習や読解の解答など、ユーザーが入力・生成したテキストを、AIによるフィードバック生成のため当社のバックエンドを経由して Anthropic 社の Claude API に送信します。</li>
+  <li><strong>学習の記録と分析（iOS 版 1.12・Android 版 1.4.0 から）</strong>: 学習した単語・文法、読解の正誤、発音の点数、模擬試験の結果、AI 会話のやりとりを、端末の中に学習の記録として保存します。AI 機能に同意している場合、1 日 1 回、この記録の要約（テキスト）を当社のバックエンドを経由して Anthropic 社の Claude API に送り、良くなったところ・力を入れたいところ・今日の目標をまとめます。録音の声で話す会話では、あなたの答え（文字起こし）を同じ経路で送り、返事を選びます。分析の結果は端末の中にだけ保存します。</li>
   <li><strong>音声（マイク）</strong>: 発音の採点・AI 会話のためにマイクで録音した音声を使用します。発音の採点（iOS 版 1.10・Android 版 1.3.0 から）は端末の中の音声認識モデルで行い、音声も結果も端末の外に送りません（モデルは初回に当社のサーバーからダウンロードします）。AI 会話の文字起こしには Apple の音声認識機能を利用し、この過程で音声が Apple のサーバーに送信される場合があります。録音音声を当社が収集・保存することはありません。</li>
   <li><strong>アプリ内設定・学習進捗</strong>: 学習プラン、目標、ダウンロード状態などは端末内（ローカルストレージ）にのみ保存されます。</li>
 </ul>
@@ -85,7 +86,10 @@
 <h3>10. Android 版について</h3>
 <p>Android 版（Google Play で配信）には次の違いがあります。上の 1〜9 のうち、ここに書いていないことは Android 版にも当てはまります。<strong>利用者の氏名・連絡先・アカウントなどの個人情報は取得しません。</strong></p>
 <ul>
-  <li><strong>AI 機能はありません（1.0）</strong>: Android 版 1.0 には AI 機能が無く、Anthropic 社へのテキストの送信は行いません。マイクも使わず、Apple 社への送信も行いません。</li>
+  <li><strong>AI 機能（1.4.0 以降）</strong>: Android 版の AI 機能は「AI 会話」「録音の声で話す会話」の返事選び、1 日 1 回の「学習の分析」（上の「学習の記録と分析」のとおり）です。あなたが話して文字起こししたポルトガル語のテキストと学習記録の要約を、当社のバックエンドを経由して Anthropic 社の Claude API に送ります。送る前にアプリ内で内容を示して同意を得ること、同意しなければ送らないこと、「設定」→「AI機能について」から取り消せることは 4 のとおりです。読解の添削など、上のほかの AI 機能は Android 版にはありません。1.0〜1.3 には AI 機能はありません。Apple 社への送信は Android 版では行いません。</li>
+  <li><strong>不正利用の防止（Play Integrity、1.4.0 以降）</strong>: AI 機能を使うとき、アプリが正規のものかを確かめるため、Google LLC の Play Integrity API の判定と、アプリが端末内で作った識別子（ランダムな文字列。氏名や端末の ID とは結びつきません）を当社のバックエンドに送り、回数の制限に使います。</li>
+  <li><strong>AI の応答の報告（1.4.0 以降）</strong>: AI の応答のそばの旗のボタンから、不適切な内容や間違いを報告できます。報告すると、その応答の文・直前にあなたが話した文・選んだ理由・任意のひとこと・アプリの版と表示言語が当社のバックエンド（Cloudflare, Inc.）に保存されます。IP アドレスや端末の識別子は保存しません。</li>
+  <li><strong>会話の音声認識（マイク、1.4.0 以降）</strong>: AI 会話・録音の声で話す会話で答えるとき、端末の音声認識サービス（多くの端末では Google LLC が提供）が声を文字にします。この過程で音声が音声認識サービスの提供者のサーバーに送られる場合があり、その提供者のプライバシーポリシーに従って扱われます。アプリは音声を保存せず、当社にも送りません。マイクはボタンを押したときだけ使います。</li>
   <li>学習の設定・進み具合・単語帳・模擬試験の結果は、端末内（Android の SharedPreferences）にのみ保存され、アプリを削除すると消去されます。</li>
   <li>模擬試験の聴解の録音は、利用者が選んだときに当社の配信サーバー（Cloudflare 上の audio.ars-develop.workers.dev）から取得して端末に保存します。この通信に利用者を識別する情報は含めません。</li>
   <li>聴解（ラジオ）は、上記 4-2 と同じく RTP の配信サーバーから直接再生します（Android 版には端末への保存はありません）。</li>
@@ -105,6 +109,7 @@
 <h3>2. Information We Process</h3>
 <ul>
   <li><strong>Learning content (text):</strong> Text you enter or generate (e.g., conversation practice and reading answers) is sent through our backend to Anthropic's Claude API to produce AI feedback.</li>
+  <li><strong>Study records and analysis (iOS version 1.12 / Android version 1.4.0 and later):</strong> The words and grammar you study, your reading results, pronunciation scores, mock exam results and AI conversations are saved on your device as a study record. If you have agreed to the AI features, once a day a text summary of this record is sent through our backend to Anthropic's Claude API to sum up what improved, what to work on and a goal for today. In &ldquo;Talk with a recorded voice&rdquo; conversations, your answers (as transcribed) are sent the same way to choose the teacher's reply. The analysis results are stored only on your device.</li>
   <li><strong>Audio (microphone):</strong> Microphone audio is used for pronunciation scoring and AI conversation. Pronunciation scoring (iOS version 1.10 and later, Android version 1.3.0 and later) runs on an on-device speech recognition model; neither the audio nor the results leave your device (the model is downloaded once from our server). Speech-to-text for AI conversation uses Apple's speech recognition, which may transmit audio to Apple's servers. We do not collect or store your audio recordings.</li>
   <li><strong>In-app settings &amp; progress:</strong> Study plans, goals, and download state are stored only on your device (local storage).</li>
 </ul>
@@ -137,7 +142,10 @@
 <h3>10. Android version</h3>
 <p>The Android version (distributed on Google Play) differs as follows. Anything in sections 1&ndash;9 not addressed here also applies to the Android version. <strong>It collects no personal information such as your name, contact details or account.</strong></p>
 <ul>
-  <li><strong>No AI features (version 1.0):</strong> Android version 1.0 has no AI features and sends no text to Anthropic. It does not use the microphone and sends nothing to Apple.</li>
+  <li><strong>AI features (version 1.4.0 and later):</strong> On Android, the AI features are &ldquo;AI conversation&rdquo;, choosing the teacher&rsquo;s reply in &ldquo;Talk with a recorded voice&rdquo; conversations, and the once-a-day study analysis (see &ldquo;Study records and analysis&rdquo; above). The Portuguese text you speak, as transcribed, and a summary of your study record are sent through our backend to Anthropic&rsquo;s Claude API. As described in section 4, the App explains this and asks for your consent before sending anything, sends nothing if you do not consent, and lets you withdraw consent in Settings &rarr; &ldquo;AI機能について&rdquo;. The other AI features above (such as reading corrections) are not in the Android version. Versions 1.0 to 1.3 have no AI features. Nothing is sent to Apple on Android.</li>
+  <li><strong>Abuse prevention (Play Integrity, version 1.4.0 and later):</strong> When you use an AI feature, the App sends a Google LLC Play Integrity API verdict and an identifier the App generates on your device (a random string not linked to your name or device IDs) to our backend, to confirm the App is genuine and to enforce usage limits.</li>
+  <li><strong>Reporting AI responses (version 1.4.0 and later):</strong> You can report inappropriate content or mistakes with the flag button next to an AI response. A report stores the response text, the sentence you spoke just before it, the reason you chose, your optional comment, and the App version and display language on our backend (Cloudflare, Inc.). We do not store your IP address or device identifiers.</li>
+  <li><strong>Speech recognition for conversations (microphone, version 1.4.0 and later):</strong> When you answer in AI conversation or recorded-voice conversations, your device&rsquo;s speech recognition service (provided by Google LLC on most devices) converts your voice to text. Audio may be sent to that provider&rsquo;s servers in this process and is handled under its privacy policy. The App does not store the audio and does not send it to us. The microphone is used only when you tap the button.</li>
   <li>Settings, progress, the word book and mock-exam results are stored only on your device (Android SharedPreferences) and are removed when you uninstall the app.</li>
   <li>Mock-exam listening recordings are downloaded from our distribution server (audio.ars-develop.workers.dev on Cloudflare) when you choose to, and kept on your device. These requests carry no information that identifies you.</li>
   <li>Radio plays directly from RTP's servers, as described in 4-2 (the Android version does not save episodes to the device).</li>
